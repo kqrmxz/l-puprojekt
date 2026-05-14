@@ -1,0 +1,19 @@
+{
+    "name": "DreamScape",
+    "short_name": "DreamScape",
+    "description": "AI-powered dream journal and dream visualization platform.",
+    "start_url": "./index.php",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#050511",
+    "theme_color": "#070713",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "assets/icons/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
